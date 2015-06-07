@@ -33,8 +33,8 @@ Representing genotypes of individuals in Python
 
 #Week 3 - 5/8 to 5/14
 ###Weekly Progress
-When taking two randomly generated individuals and "breeding" them twice, the two resulting children should be at least 50% similar. (Verified) 
-Baseline algorithm works as expected with generated genotypes.
+When taking two randomly generated individuals and "breeding" them twice, the two resulting children should be at least 50% similar. (Verified) <br>
+Baseline algorithm works as expected with generated genotypes.<br>
 Alternate algorithm also works as expected.
 
 ###Next Week Plan
