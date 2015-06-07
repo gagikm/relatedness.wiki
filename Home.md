@@ -13,5 +13,4 @@ The genotypes of two individuals.
 The two individuals are siblings or they are not siblings. 
 
 ###Weekly Updates#
-
-
+[Weekly Updates](https://github.com/gagikm/relatedness/wiki/Weekly-Updates)
